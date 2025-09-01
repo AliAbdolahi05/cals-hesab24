@@ -1,0 +1,22 @@
+
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/logo.png" type="image/png" sizes="any"/>
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#0f172a">
+    <link href="https://cdn.jsdelivr.net/npm/vazirmatn@33.003/dist/font-face.css" rel="stylesheet">
+    <title>ماشین‌حساب‌های کاربردی</title>
+  </head>
+  <body class="font-vazir bg-gradient-to-br from-[#0f172a] via-[#111827] to-[#1f2937] text-neutral-100 min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+      }
+    </script>
+  </body>
+</html>
